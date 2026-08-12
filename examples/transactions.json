@@ -1,0 +1,30 @@
+[
+  {
+    "id": "txn-001",
+    "date": "2026-08-03",
+    "description": "Salary",
+    "category": "income",
+    "amount": 4200.00
+  },
+  {
+    "id": "txn-002",
+    "date": "2026-08-04",
+    "description": "Rent",
+    "category": "housing",
+    "amount": -1500.00
+  },
+  {
+    "id": "txn-003",
+    "date": "2026-08-08",
+    "description": "Groceries",
+    "category": "food",
+    "amount": -86.42
+  },
+  {
+    "id": "txn-004",
+    "date": "2026-09-02",
+    "description": "Freelance invoice",
+    "category": "income",
+    "amount": 650.00
+  }
+]
